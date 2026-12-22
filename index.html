@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusEvents</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- header -->
+<header class="site-header">
+    <div class="header-container">
+    <div class="header-left">
+        <a href="#" class="logo">CampusEvents</a>
+        <nav class="main-nav">
+        <ul>
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="https://www.dicoding.com/users/faren_tresandra/academies" target="_blank" rel="noopener noreferrer">Profil</a></li>
+        </ul>
+        </nav>
+    </div>
+    <div class="header-right">
+        <div class="search-box">
+        <span class="material-symbols-outlined">search</span>
+        <input type="text" placeholder="Cari event...">
+        </div>
+        <button class="profile-btn">
+        <span class="material-symbols-outlined">person</span>
+        <span>Profil</span>
+        </button>
+    </div>
+    </div>
+</header>
+
+<!-- hero section -->
+<section class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+    <h1>CampusEvents.</h1>
+    <p>Discover, book, and experience the best academic, social, and cultural events!</p>
+    <a href="#events" class="cta-button">
+        <span class="material-symbols-outlined">calendar_month</span>
+        Jelajahi Event
+    </a>
+    </div>
+</section>
+
+<!-- filter -->
+<section class="category-section">
+    <div class="category-container">
+    <button class="category-card">
+        <span class="material-symbols-outlined">music_note</span>
+        <span>Musics</span>
+    </button>
+    <button class="category-card">
+        <span class="material-symbols-outlined">sports_basketball</span>
+        <span>Sports</span>
+    </button>
+    <button class="category-card">
+        <span class="material-symbols-outlined">school</span>
+        <span>Academics</span>
+    </button>
+    <button class="category-card">
+        <span class="material-symbols-outlined">laptop</span>
+        <span>Technology</span>
+    </button>
+    <button class="category-card">
+        <span class="material-symbols-outlined">palette</span>
+        <span>Arts</span>
+    </button>
+    </div>
+</section>
+
+<!-- content -->
+<div class="content-container">    
+    <!-- aside -->
+    <aside>
+    <div class="aside-widget">
+        <h3>Filter Kategori</h3>
+        <ul class="filter-list">
+        <li class="active"><span class="material-symbols-outlined">check_box</span>Musics</li>
+        <li><span class="material-symbols-outlined">check_box_outline_blank</span>Sports</li>
+        <li><span class="material-symbols-outlined">check_box_outline_blank</span>Academics</li>
+        <li><span class="material-symbols-outlined">check_box_outline_blank</span>Technology</li>
+        <li><span class="material-symbols-outlined">check_box_outline_blank</span>Arts</li>
+        </ul>
+    </div>
+
+    <div class="aside-divider"></div>
+
+    <!-- foto -->
+    <div class="aside-widget profile-widget">
+        <span class="label-caps">Profile</span>
+        <img src="assets/profile.jpg" alt="Foto Profil Pembuat Website">
+        <h3>Faren Tresandra Nafasya</h3>
+        <p class="role">System Information</p>
+        <p>Mahasiswa Sistem Informasi UPN Veteran Jawa Timur dan pengembang website CampusEvents</p>
+    </div>
+    </aside>
+
+    <!-- main content -->
+    <main id="events">
+    <div class="section-header">
+        <h2>Upcoming Events</h2>
+        <a href="#">See all<span class="material-symbols-outlined">arrow_forward</span></a>
+    </div>
+
+    <div class="event-grid">
+        <!-- card 1-->
+        <article class="event-card">
+        <div class="card-image">
+            <img src="assets/sitasi2.png" alt="Foto Banner Event SITASI 2026">
+        </div>
+        <div class="card-body">
+            <div class="card-title-row">
+            <h3> Seminar Nasional Teknologi dan Sistem Informasi Bela Negara</h3>
+            </div>
+            <div class="card-details">
+            <p><span class="material-symbols-outlined">event</span> 03 Juni, 08:00 WIB</p>
+            <p><span class="material-symbols-outlined">location_on</span>UPN Veteran Jawa Timur</p>
+            </div>
+            <div class="card-footer">
+            <span class="price">Rp 150.000</span>
+            <span class="material-symbols-outlined">chevron_right</span>
+            </div>
+        </div>
+        </article>
+
+        <!-- card 2-->
+        <article class="event-card">
+        <div class="card-image">
+            <img src="assets/DBL.jpg" alt="Foto Event DBL">
+        </div>
+        <div class="card-body">
+            <div class="card-title-row">
+                <h3>Honda DBL with Kopi Good Day 2026</h3>
+            </div>
+            <div class="card-details">
+                <p><span class="material-symbols-outlined">event</span> 9 Oktober, 18.00</p>
+                <p><span class="material-symbols-outlined">location_on</span>DBL Arena Surabaya</p>
+            </div>
+            <div class="card-footer">
+                <span class="price">Rp 30.000</span>
+                <span class="material-symbols-outlined">chevron_right</span>
+            </div>
+        </div>
+        </article>
+    </div>
+    </main>
+
+</div>
+
+<!-- footer -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-brand">
+        <h2>CampusEvents</h2>
+        <p>Your trusted website for campus events and ticketing.</p>
+    </div>
+    <div class="footer-links">
+        <a href="#">Contact Us</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+    </div>
+    <div class="footer-copyright">
+        <p>&copy; 2026 CampusEvents. All rights reserved.</p>
+    </div>
+    </div>
+</footer>
+
+</body>
+</html>
